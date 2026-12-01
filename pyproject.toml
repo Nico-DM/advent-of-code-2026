@@ -7,7 +7,9 @@ authors = [
     { name = "Nico-DM", email = "nicomgaletto@gmail.com" }
 ]
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "pytest>=9.2.0",
+]
 
 [project.scripts]
 advent-of-code-2026 = "advent_of_code_2026:main"

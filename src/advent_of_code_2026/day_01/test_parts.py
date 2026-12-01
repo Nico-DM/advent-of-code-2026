@@ -1,0 +1,9 @@
+import unittest
+
+from advent_of_code_2026.day_01.part_1 import multiply_most_common
+
+
+class TestParts(unittest.TestCase):
+    def test_part_1(self):
+        result: int = multiply_most_common("inputs/day_01/example.txt", 3)
+        self.assertEqual(result, 186276)
