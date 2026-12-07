@@ -1,6 +1,7 @@
 import unittest
 
 from advent_of_code_2026.day_05.part_1 import sum_all_possible_numbers
+from advent_of_code_2026.day_05.part_2 import sum_all_possible_numbers_with_max_digits
 
 
 class TestParts(unittest.TestCase):
@@ -9,4 +10,5 @@ class TestParts(unittest.TestCase):
         self.assertEqual(result, 4268)
 
     def test_part_2(self):
-        pass
+        result: int = sum_all_possible_numbers_with_max_digits("inputs/day_05/example.txt", 4)
+        self.assertEqual(result, 35332647)
