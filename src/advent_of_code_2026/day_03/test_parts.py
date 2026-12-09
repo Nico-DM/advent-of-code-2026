@@ -4,7 +4,7 @@ from advent_of_code_2026.day_03.part_1 import count_squares
 from advent_of_code_2026.day_03.part_2 import count_rotated_squares
 
 
-class TestParts(unittest.TestCase):
+class TestPartsDay03(unittest.TestCase):
     def test_part_1(self):
         expected = [1]*4 + [2]*4 + [5, 30]
         for i in range(len(expected)):

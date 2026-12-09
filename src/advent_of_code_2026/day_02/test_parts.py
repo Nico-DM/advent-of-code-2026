@@ -4,7 +4,7 @@ from advent_of_code_2026.day_02.part_1 import get_total_distance
 from advent_of_code_2026.day_02.part_2 import get_max_distance
 
 
-class TestParts(unittest.TestCase):
+class TestPartsDay02(unittest.TestCase):
     def test_part_1(self):
         expected = [16, 11, 30, 35]
         for i in range(4):
